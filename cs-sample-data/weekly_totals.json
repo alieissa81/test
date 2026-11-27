@@ -1,0 +1,134 @@
+[
+{
+"week_start": "2026-08-31",
+"tickets_created": 2298,
+"tickets_resolved": 2180,
+"backlog_end": 528,
+"first_response_min": 75.4,
+"csat_pct": 84.2,
+"sla_met_pct": 85.9,
+"fcr_pct": 69.8,
+"handle_time_min": 12.0
+},
+{
+"week_start": "2026-09-07",
+"tickets_created": 2464,
+"tickets_resolved": 2348,
+"backlog_end": 644,
+"first_response_min": 73.3,
+"csat_pct": 83.6,
+"sla_met_pct": 85.2,
+"fcr_pct": 70.2,
+"handle_time_min": 11.9
+},
+{
+"week_start": "2026-09-14",
+"tickets_created": 2523,
+"tickets_resolved": 2419,
+"backlog_end": 748,
+"first_response_min": 72.9,
+"csat_pct": 84.0,
+"sla_met_pct": 85.2,
+"fcr_pct": 70.8,
+"handle_time_min": 11.6
+},
+{
+"week_start": "2026-09-21",
+"tickets_created": 2436,
+"tickets_resolved": 2330,
+"backlog_end": 854,
+"first_response_min": 71.6,
+"csat_pct": 83.3,
+"sla_met_pct": 84.1,
+"fcr_pct": 72.4,
+"handle_time_min": 11.7
+},
+{
+"week_start": "2026-09-28",
+"tickets_created": 2513,
+"tickets_resolved": 2433,
+"backlog_end": 934,
+"first_response_min": 66.8,
+"csat_pct": 83.5,
+"sla_met_pct": 84.3,
+"fcr_pct": 71.9,
+"handle_time_min": 12.0
+},
+{
+"week_start": "2026-10-05",
+"tickets_created": 2682,
+"tickets_resolved": 2563,
+"backlog_end": 1053,
+"first_response_min": 70.8,
+"csat_pct": 82.6,
+"sla_met_pct": 83.6,
+"fcr_pct": 72.0,
+"handle_time_min": 11.9
+},
+{
+"week_start": "2026-10-12",
+"tickets_created": 2692,
+"tickets_resolved": 2630,
+"backlog_end": 1115,
+"first_response_min": 65.0,
+"csat_pct": 81.9,
+"sla_met_pct": 83.2,
+"fcr_pct": 71.8,
+"handle_time_min": 12.2
+},
+{
+"week_start": "2026-10-19",
+"tickets_created": 2714,
+"tickets_resolved": 2767,
+"backlog_end": 1062,
+"first_response_min": 51.3,
+"csat_pct": 82.5,
+"sla_met_pct": 85.5,
+"fcr_pct": 71.5,
+"handle_time_min": 11.3
+},
+{
+"week_start": "2026-10-26",
+"tickets_created": 2778,
+"tickets_resolved": 2830,
+"backlog_end": 1010,
+"first_response_min": 50.2,
+"csat_pct": 83.1,
+"sla_met_pct": 87.0,
+"fcr_pct": 71.5,
+"handle_time_min": 11.3
+},
+{
+"week_start": "2026-11-02",
+"tickets_created": 2907,
+"tickets_resolved": 2982,
+"backlog_end": 935,
+"first_response_min": 48.1,
+"csat_pct": 84.8,
+"sla_met_pct": 88.6,
+"fcr_pct": 71.7,
+"handle_time_min": 11.0
+},
+{
+"week_start": "2026-11-09",
+"tickets_created": 3160,
+"tickets_resolved": 3265,
+"backlog_end": 830,
+"first_response_min": 43.1,
+"csat_pct": 85.0,
+"sla_met_pct": 90.5,
+"fcr_pct": 73.6,
+"handle_time_min": 11.3
+},
+{
+"week_start": "2026-11-16",
+"tickets_created": 3262,
+"tickets_resolved": 3369,
+"backlog_end": 723,
+"first_response_min": 44.3,
+"csat_pct": 86.4,
+"sla_met_pct": 90.8,
+"fcr_pct": 71.4,
+"handle_time_min": 11.6
+}
+]
