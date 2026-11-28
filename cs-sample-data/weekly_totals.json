@@ -130,5 +130,16 @@
 "sla_met_pct": 90.8,
 "fcr_pct": 71.4,
 "handle_time_min": 11.6
+},
+{
+"week_start": "2026-11-23",
+"tickets_created": 3306,
+"tickets_resolved": 3353,
+"backlog_end": 676,
+"first_response_min": 42.2,
+"csat_pct": 86.5,
+"sla_met_pct": 91.0,
+"fcr_pct": 72.3,
+"handle_time_min": 11.6
 }
 ]

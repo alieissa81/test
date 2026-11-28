@@ -718,5 +718,65 @@
 "fcr_pct": 62.1,
 "first_response_min": 37.5,
 "handle_time_min": 8.5
+},
+{
+"week_start": "2026-11-23",
+"channel": "Email",
+"tickets_created": 1001,
+"tickets_resolved": 1015,
+"backlog_end": 205,
+"csat_pct": 83.9,
+"sla_met_pct": 85.4,
+"fcr_pct": 66.5,
+"first_response_min": 102.9,
+"handle_time_min": 12.6
+},
+{
+"week_start": "2026-11-23",
+"channel": "Live chat",
+"tickets_created": 1276,
+"tickets_resolved": 1294,
+"backlog_end": 261,
+"csat_pct": 89.4,
+"sla_met_pct": 96.4,
+"fcr_pct": 76.3,
+"first_response_min": 1.7,
+"handle_time_min": 9.5
+},
+{
+"week_start": "2026-11-23",
+"channel": "Phone",
+"tickets_created": 576,
+"tickets_resolved": 584,
+"backlog_end": 118,
+"csat_pct": 87.8,
+"sla_met_pct": 92.3,
+"fcr_pct": 80.0,
+"first_response_min": 3.0,
+"handle_time_min": 15.2
+},
+{
+"week_start": "2026-11-23",
+"channel": "Web form",
+"tickets_created": 319,
+"tickets_resolved": 324,
+"backlog_end": 65,
+"csat_pct": 83.0,
+"sla_met_pct": 87.9,
+"fcr_pct": 64.6,
+"first_response_min": 86.4,
+"handle_time_min": 11.4
+},
+{
+"week_start": "2026-11-23",
+"channel": "Social",
+"tickets_created": 134,
+"tickets_resolved": 136,
+"backlog_end": 27,
+"csat_pct": 80.3,
+"sla_met_pct": 83.3,
+"fcr_pct": 62.9,
+"first_response_min": 37.1,
+"handle_time_min": 8.7
 }
 ]
